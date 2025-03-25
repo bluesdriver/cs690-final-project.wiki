@@ -1,8 +1,6 @@
 Welcome to the cs690-final-project wiki!
 
-### Scenario 
-
-Scenario: A Day in the Life of Noah
+### Scenario: A Day in the Life of Noah
 
 Morning
 
