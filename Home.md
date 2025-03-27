@@ -48,3 +48,7 @@ Create a piece of software that helps increase efficiency in organizing communit
 * UC3: Check current information on volunteers and supplies for an event
   * [NFR1: User can easily navigate to events and access update and view functions](https://github.com/windowmipers/cs690-final-project/issues/9)
   * [FR8: User can view data on events](https://github.com/windowmipers/cs690-final-project/issues/8)
+
+### Constraints
+
+This project will use a console project as the user interface and use dotnet version 8.
