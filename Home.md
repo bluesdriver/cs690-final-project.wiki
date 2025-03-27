@@ -36,9 +36,12 @@ Create a piece of software that helps in more efficiently organizing community v
 
 ### Use Cases
 * UC1: Register volunteers for an event
+  * [FR5: User can create new events](https://github.com/windowmipers/cs690-final-project/issues/5)
   * [FR1: User can add new volunteers to the system](https://github.com/windowmipers/cs690-final-project/issues/1)
   * [FR4: User can register volunteers for different events](https://github.com/windowmipers/cs690-final-project/issues/4)
+  * [FR2: User can update volunteer assigned roles](https://github.com/windowmipers/cs690-final-project/issues/2)
 * UC2: Track needed supplies for an event
+  * [FR5: User can create new events](https://github.com/windowmipers/cs690-final-project/issues/5)
   * [NFR1: User can easily navigate to events and access update and view functions](https://github.com/windowmipers/cs690-final-project/issues/9)
   * [FR6: User can update needed supplies for an event](https://github.com/windowmipers/cs690-final-project/issues/6)
   * [FR7: User can update whether needed supplies for an event have been obtained](https://github.com/windowmipers/cs690-final-project/issues/7)
