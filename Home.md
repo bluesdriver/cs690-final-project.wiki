@@ -32,7 +32,7 @@ At the end of the day, Noah reflects on how important these community events are
 
 ### Business Requirement
 
-Create a piece of software that helps in more efficiently organizing community volunteer events by keeping better track of data.
+Create a piece of software that helps increase efficiency in organizing community volunteer events by keeping better track of data.
 
 ### Use Cases
 * UC1: Register volunteers for an event
