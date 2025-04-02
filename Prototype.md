@@ -1,1 +1,1 @@
-[Link to diagram](https://excalidraw.com/#json=KghQjF-797KVeZOGgej_i,-y_ioassfiKMuuU7azMheg)
+![Prototype](https://github.com/user-attachments/assets/715c225e-7308-4f4c-81dc-b9481eee03ca)
