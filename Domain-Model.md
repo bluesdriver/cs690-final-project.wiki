@@ -1,1 +1,1 @@
-![domain model](https://github.com/user-attachments/assets/f3836ade-1975-4394-b22d-8b4ab9005d50)
+<img width="464" alt="Screenshot 2025-04-03 145954" src="https://github.com/user-attachments/assets/ef9facae-6952-454a-8cc9-46dc4534cb13" />
