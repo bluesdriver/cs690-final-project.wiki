@@ -22,12 +22,12 @@ Events:
 
    -displays event name, option to edit name, lists volunteers and supplies with options to add a volunteer or item
 
-      -edit name: prompts input for new name
+     -edit name: prompts input for new name
 
-      -add volunteer: lists volunteers other than ones already signed up for the event, or can cancel
+     -add volunteer: lists volunteers other than ones already signed up for the event, or can cancel
 
-      -volunteer selected: lists name and role with options to edit role or go back
+     -volunteer selected: lists name and role with options to edit role or go back
 
-      -add item: prompts input for name and whether it's been acquired
+     -add item: prompts input for name and whether it's been acquired
 
-      -item selected: displays name and whether acquired or not, can update this information or go back
+     -item selected: displays name and whether acquired or not, can update this information or go back
