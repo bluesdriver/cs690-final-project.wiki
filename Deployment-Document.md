@@ -5,5 +5,5 @@
 
 # Running the application
 * Install dotnet runtime [.NET Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
-* Go inside the unzipped directory
-* Run "dotnet CommunityEvents.csproj" in terminal
+* Go inside the unzipped directory and then inside the "CommunityEvents" folder
+* Run the command "dotnet run" in the terminal
