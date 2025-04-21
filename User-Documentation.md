@@ -1,5 +1,3 @@
-Note: only volunteer mode is implemented in current version
-
 ## Steps:
 
 1. Run the application
