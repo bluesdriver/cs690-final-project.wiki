@@ -1,17 +1,27 @@
 ### Event List:
 
-* Create a new event
+* New Event
 
-  * prompts inputting a name, or can cancel
+  * prompts inputting a name
 
-* Select an event from the list
+* Delete Event
+  
+  * select an event from the list to delete
+
+* Select Event (after which you select an event from the list)
 
   * displays event name, lists volunteers and items with options to add, delete. or update the status (role for volunteers and if acquired for items) of a volunteer or item
 
-  * Add volunteer: lists volunteers other than ones already signed up for the event, or can cancel
+  * Add Volunteer: enter the volunteer's name
 
-  * 
+  * Add Item: enter the item name
 
-  * add item: prompts input for name and whether it's been acquired
+  * Delete Volunteer: select a volunteer to delete from the list
 
-  * item selected: displays name and whether acquired or not, can update this information or go back
+  * Delete Item: select an item to delete from the list
+
+  * Update Volunteer Role: select a volunteer then type in an assigned role
+
+  * Change Item Status: select an item then select if it's been acquired or not
+
+  * Exit: back to event list
